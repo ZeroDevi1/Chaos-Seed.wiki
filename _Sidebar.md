@@ -3,6 +3,8 @@
 - [[FFI_API]]
 - [[FFI_CSharp]]
 - [[FFI_BUILD]]
+- [[Daemon_API]]
+- [[Daemon_CSharp]]
 - [[TODO]]
 - [[TODO_NEXT]]
 - [[DEVLOG]]
