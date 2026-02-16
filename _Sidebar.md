@@ -1,5 +1,6 @@
 - [[Home]]
 - [[BUILD_WINUI3]]
+- [[BUILD_CHAOS_FLUTTER]]
 - [[FFI_API]]
 - [[FFI_CSharp]]
 - [[FFI_BUILD]]
